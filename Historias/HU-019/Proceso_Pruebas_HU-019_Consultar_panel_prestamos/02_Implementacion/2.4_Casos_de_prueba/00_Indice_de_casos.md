@@ -19,4 +19,3 @@ Estado: diseño para revisión; no ejecutado.
 - [PRE-PAN-016 · Lectura en computador y móvil](PRE-PAN-016.md)
 - [PRE-PAN-017 · Fechas en hora local](PRE-PAN-017.md)
 
-Los anteriores PRE-019 se conservan como borradores históricos.

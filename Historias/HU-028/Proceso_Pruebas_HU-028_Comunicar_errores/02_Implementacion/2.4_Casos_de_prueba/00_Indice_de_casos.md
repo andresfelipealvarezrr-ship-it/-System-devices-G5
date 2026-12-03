@@ -16,4 +16,3 @@ Estado: diseño para revisión; no ejecutado.
 - [PRE-ERR-013 · Errores legibles en pantallas](PRE-ERR-013.md)
 - [PRE-ERR-014 · Relacionar identificador de atención](PRE-ERR-014.md)
 
-Los anteriores PRE-028 se conservan como borradores históricos.

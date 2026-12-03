@@ -1,3 +1,5 @@
-# Preparación · HU-028
+# Preparación
 
-[Historia y criterios originales](../../Ficha_original.md). [Plan y técnicas iniciales](../../Plan_y_revision.md). [Escenarios iniciales](../../Casos_y_scripts.md). Pendiente preparar archivos 1.1 a 1.4 y revisar variantes y RNF de la ficha.
+[Ficha original](../../Ficha_original.md) · [Análisis](1.1_Analisis_de_la_HU.md) · [Criterios](1.2_Criterios_de_aceptacion.md) · [Técnicas](1.3_Tipos_y_tecnicas_de_prueba.md) · [Escenarios](1.4_Escenarios_de_prueba.md).
+
+Diseño para revisión. Las dudas siguen pendientes de respuesta.

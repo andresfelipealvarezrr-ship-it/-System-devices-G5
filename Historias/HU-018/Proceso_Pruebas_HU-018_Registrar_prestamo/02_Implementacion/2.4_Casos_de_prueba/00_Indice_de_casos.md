@@ -18,4 +18,3 @@ Estado: diseño para revisión; no ejecutado.
 - [PRE-SOL-015 · Solicitud en computador y teléfono](PRE-SOL-015.md)
 - [PRE-SOL-016 · Fecha de préstamo en dos zonas](PRE-SOL-016.md)
 
-Los anteriores PRE-018 se conservan como borradores históricos.

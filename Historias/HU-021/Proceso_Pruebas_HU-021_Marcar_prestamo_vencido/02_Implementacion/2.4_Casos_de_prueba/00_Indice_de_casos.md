@@ -11,4 +11,3 @@ Diseño pendiente de revisión. No ejecutados.
 - [PRE-VEN-008 · Cambio genérico público sin sesión](PRE-VEN-008.md)
 - [PRE-VEN-009 · Persistencia de marcado vencido](PRE-VEN-009.md)
 
-Los antiguos PRE-021-xx se conservan como borradores anteriores; la matriz usa PRE-VEN.
