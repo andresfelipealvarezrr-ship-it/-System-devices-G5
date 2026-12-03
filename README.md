@@ -22,3 +22,7 @@ Preparación inicial: 32 criterios identificados. Diseño, revisión y ejecució
 - Trabajar cada historia en su rama y solicitar revisión al grupo 4 mediante PR.
 - Revisar las siete historias del grupo 1 y confirmar correcciones.
 - Mantener ejecución y evaluación como no ejecutadas mientras no haya evidencia real.
+
+## Trabajo en ramas y exposición
+
+Los diseños se consultan en las PR mientras no estén integrados a main: [HU-018 #7](../../pull/7), [HU-019 #8](../../pull/8), [HU-020 #6](../../pull/6), [HU-021 #9](../../pull/9), [HU-028 #10](../../pull/10). Son borradores, con diseño y revisión pendientes. [Organización y presentación propuestas](00_Organizacion/Plan_y_presentacion.md). El grupo 4 debe revisar; el grupo 5 debe revisar al grupo 1.
