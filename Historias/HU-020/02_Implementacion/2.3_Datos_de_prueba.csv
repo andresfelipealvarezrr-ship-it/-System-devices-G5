@@ -1,0 +1,9 @@
+id,actor,prestamo,estado_inicial,dispositivo,condicion
+D-001,soporte S-01,P-01,activo,E-01,ocupado
+D-002,administrador A-01,P-02,vencido,E-02,ocupado
+D-003,soporte S-01,P-03,devuelto,E-03,fecha F-03 conocida
+D-004,soporte S-01,P-404,inexistente,E-04,registro P-04 y E-04 como referencia
+D-005,usuario U-05,P-05,activo,E-05,ocupado; variante sin sesion
+D-006,soporte S-01,P-06,activo,E-06,ocupado; reinicio autorizado
+D-007,soporte S-07,P-07A y P-07B,activo,E-07A y E-07B,prestamos independientes para computador y movil
+D-008,soporte S-08,P-08,devuelto,E-08,instante T-08 conocido y dos zonas por seleccionar
