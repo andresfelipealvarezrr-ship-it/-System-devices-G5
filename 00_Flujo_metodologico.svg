@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720">
+  <rect width="1600" height="720" fill="#f5f7fb"/>
+  <text x="800" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#17324d">Flujo metodológico del proceso de pruebas</text>
+  <text x="800" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#50647a">De la preparación de cada historia a la evaluación de resultados</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="205" width="325" height="300" rx="18" fill="#e8f1ff" stroke="#2f6fbb" stroke-width="3"/>
+    <rect x="445" y="205" width="325" height="300" rx="18" fill="#e7f6f2" stroke="#19866c" stroke-width="3"/>
+    <rect x="835" y="205" width="325" height="300" rx="18" fill="#fff4df" stroke="#cf8218" stroke-width="3"/>
+    <rect x="1225" y="205" width="325" height="300" rx="18" fill="#f2eafb" stroke="#7951a1" stroke-width="3"/>
+    <text x="217" y="263" text-anchor="middle" font-size="27" font-weight="700" fill="#17324d">01 Preparación</text>
+    <text x="607" y="263" text-anchor="middle" font-size="27" font-weight="700" fill="#17324d">02 Implementación</text>
+    <text x="997" y="263" text-anchor="middle" font-size="27" font-weight="700" fill="#17324d">03 Ejecución</text>
+    <text x="1387" y="263" text-anchor="middle" font-size="27" font-weight="700" fill="#17324d">04 Evaluación</text>
+    <text x="217" y="321" text-anchor="middle" font-size="19" fill="#26384a"><tspan x="217">Analizar la historia</tspan><tspan x="217" dy="31">Definir escenarios y casos</tspan><tspan x="217" dy="31">Trazar criterios y riesgos</tspan><tspan x="217" dy="31">Revisar por pares</tspan></text>
+    <text x="607" y="321" text-anchor="middle" font-size="19" fill="#26384a"><tspan x="607">Preparar procedimientos</tspan><tspan x="607" dy="31">Preparar datos de prueba</tspan><tspan x="607" dy="31">Configurar el ambiente</tspan><tspan x="607" dy="31">Verificar los apoyos</tspan></text>
+    <text x="997" y="321" text-anchor="middle" font-size="19" fill="#26384a"><tspan x="997">Ejecutar cada caso</tspan><tspan x="997" dy="31">Comparar resultados</tspan><tspan x="997" dy="31">Guardar evidencias</tspan><tspan x="997" dy="31">Registrar defectos</tspan></text>
+    <text x="1387" y="321" text-anchor="middle" font-size="19" fill="#26384a"><tspan x="1387">Consolidar cobertura</tspan><tspan x="1387" dy="31">Revisar defectos abiertos</tspan><tspan x="1387" dy="31">Evaluar riesgos</tspan><tspan x="1387" dy="31">Informar resultados</tspan></text>
+    <path d="M385 355 H433" fill="none" stroke="#50647a" stroke-width="5" marker-end="url(#arrow)"/>
+    <path d="M775 355 H823" fill="none" stroke="#50647a" stroke-width="5" marker-end="url(#arrow)"/>
+    <path d="M1165 355 H1213" fill="none" stroke="#50647a" stroke-width="5" marker-end="url(#arrow)"/>
+    <path d="M1390 530 C1390 625, 215 625, 215 530" fill="none" stroke="#8292a3" stroke-width="3" stroke-dasharray="10 8" marker-end="url(#arrow-light)"/>
+    <text x="800" y="610" text-anchor="middle" font-size="18" fill="#50647a">Los hallazgos pueden actualizar la preparación y los casos afectados</text>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#50647a"/></marker>
+    <marker id="arrow-light" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#8292a3"/></marker>
+  </defs>
+</svg>
