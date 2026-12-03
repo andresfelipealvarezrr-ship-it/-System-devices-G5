@@ -1,7 +1,10 @@
-id,preparacion,resultado_previsto
-"D-021-01","Soporte S01; P01 activo y E01 ocupado.","P01 aparece vencido y no devuelto."
-"D-021-02","P02 marcado vencido y E02 asociado ocupado.","E02 sigue no disponible y conserva la asignación."
-"D-021-03","Préstamo activo; usuario U01 sin perfil administrativo y navegador sin sesión.","Ninguno accede a la función administrativa del panel."
-"D-021-04","P04 activo; no se ha realizado el marcado manual.","El sistema no calcula ni aplica automáticamente una fecha de vencimiento."
-"D-021-05","P05 activo y E05 ocupado; mecanismo de cambio genérico autorizado para la prueba.","No se registra devolución por ese mecanismo; la devolución requiere la acción específica de HU-020."
-"D-021-06","P06 activo y E06 ocupado; acceso al servicio público de cambio genérico; sin sesión.","La operación pública no exige sesión; no devuelve ni libera el equipo, ni concede acceso al panel protegido."
+id,estado_inicial,caracter
+D-VEN-001,"S-01, soporte con sesión; P-01 activo asociado a U-01 y E-01 ocupado.",ficticio
+D-VEN-002,"A-02, administrador con sesión; P-02 activo asociado a U-02 y E-02 ocupado.",ficticio
+D-VEN-003,S-03 con sesión de soporte; P-03 vencido asociado a U-03 y E-03 ocupado.,ficticio
+D-VEN-004,U-04 con rol usuario y sesión vigente; P-04 activo y E-04 ocupado.,ficticio
+D-VEN-005,Navegador sin sesión; P-05 activo y E-05 ocupado.,ficticio
+D-VEN-006,S-06 con sesión; P-06 activo sin acción manual ejecutada y E-06 ocupado.,ficticio
+D-VEN-007,P-07 activo y E-07 ocupado; medio autorizado de ensayo para operación genérica.,ficticio
+D-VEN-008,Navegador o cliente sin sesión; P-08 activo y E-08 ocupado; medio de ensayo autorizado para operación pública.,ficticio
+D-VEN-009,S-09 con sesión de soporte; P-09 activo y E-09 ocupado; reinicio autorizado de servicio de ensayo.,ficticio
