@@ -1,0 +1,15 @@
+id,estado_inicial,naturaleza
+D-ERR-001,Formulario de registro de ensayo; correo anaexample.test inválido; demás datos válidos ficticios.,ficticio
+D-ERR-002,Respuesta de error controlada con identificador ficticio AT-001; ambiente autorizado.,ficticio
+D-ERR-003,Respuesta controlada de fallo sin identificador; ambiente autorizado.,ficticio
+D-ERR-004,Sesión vigente de rol usuario; operación restringida de ensayo.,ficticio
+D-ERR-005,Sesión caducada o ausente; operación protegida de ensayo.,ficticio
+D-ERR-006,Identificador ficticio P404 confirmado inexistente; consulta autorizada de ensayo.,ficticio
+D-ERR-007,Préstamo o equipo ficticio en estado que produce conflicto según una regla documentada.,ficticio
+D-ERR-008,Contador de registro aislado; límite de tres solicitudes por minuto; datos ficticios válidos.,ficticio
+D-ERR-009,Ambiente autorizado para interrumpir la conexión de prueba sin afectar otros usuarios.,ficticio
+D-ERR-010,Ambiente autorizado para simular indisponibilidad del servicio.,ficticio
+D-ERR-011,Contraseña exclusivamente ficticia Faro2026Luz; rechazo de ensayo controlado.,ficticio
+D-ERR-012,"Formulario de ensayo, lector de pantalla y error de campo preparado.",ficticio
+D-ERR-013,Error de ensayo preparado; computador y teléfono.,ficticio
+D-ERR-014,Respuesta controlada con identificador AT-001; acceso de lectura autorizado al registro de ensayo.,ficticio

@@ -1,0 +1,9 @@
+id,actor,prestamo,beneficiario,estado_inicial,dispositivo,condicion
+D-001,S-01,P-01,Ana Prueba U-01,activo,E-01,ocupado sin devolucion
+D-002,A-01,P-02,Bruno Prueba U-02,vencido,E-02,ocupado sin devolucion
+D-003,S-01,P-03,Carla Prueba U-03,devuelto,E-03,fecha 2026-12-02T15:00:00Z
+D-004,S-01,P-404,no aplica,inexistente,E-04,P-04 activo y E-04 ocupado como control
+D-005,U-05,P-05,U-05,activo,E-05,ocupado y variante aislada sin sesion
+D-006,S-01,P-06,U-06,activo,E-06,ocupado; reinicio autorizado
+D-007,S-07,P-07A y P-07B,usuarios ficticios,activo,E-07A y E-07B,equipos ocupados y prestamos independientes
+D-008,S-08,P-08,usuario ficticio,devuelto,E-08,fecha 2026-12-02T15:00:00Z; zonas Bogota y Madrid
