@@ -7,7 +7,7 @@ Documento de trabajo propuesto, pendiente de acuerdo real del equipo. No registr
 | Integrante | Historias | PR |
 |---|---|---|
 | Andrés | HU-020 · Devolución | [#6](../../pull/6) |
-| Integrante 2 por confirmar | HU-018 · Registrar préstamo | [#7](../../pull/7) |
+| Luis Miguel Montalvo | HU-018 · Registrar préstamo | [#7](../../pull/7) |
 | Integrante 3 por confirmar | HU-019 · Panel de préstamos | [#8](../../pull/8) |
 | Integrante 4 por confirmar | HU-021 · Marcar vencido y HU-028 · Errores | [#9](../../pull/9), [#10](../../pull/10) |
 
