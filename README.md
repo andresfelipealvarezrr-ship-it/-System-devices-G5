@@ -28,4 +28,4 @@ Cada carpeta conserva los insumos de la rama correspondiente. Los archivos requi
 
 ## Estado real
 
-Los datos son ficticios; no se registra ejecución de pruebas. Los criterios de calidad, las variantes y los scripts necesitan revisión independiente. El grupo 4 debe revisar el trabajo del grupo 5; las revisiones registradas y pendientes del grupo 1 aparecen en el documento enlazado arriba. La integración final se hace cuando corresponda según la guía y los acuerdos del equipo.
+Los datos son ficticios; no se registra ejecución de pruebas. Los criterios de calidad, las variantes y los scripts necesitan revisión independiente. El grupo 4 solicitó cambios en #6 y aprobó las versiones originales de #9 y #10; la consolidación #14 necesita revisión; las revisiones registradas y pendientes del grupo 1 aparecen en el documento enlazado arriba. La integración final se hace cuando corresponda según la guía y los acuerdos del equipo.

@@ -8,8 +8,8 @@
 | CA-HU-020-02 | ESC-PRE-DEV-002: Devolución vencida | [PRE-DEV-002](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-002.md) | D-002 | [SCR-PRE-DEV-002](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-002.md) | No ejecutado |
 | CA-HU-020-03 | ESC-PRE-DEV-003: Devolución repetida | [PRE-DEV-003](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-003.md) | D-003 | [SCR-PRE-DEV-003](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-003.md) | No ejecutado |
 | CA-HU-020-04 | ESC-PRE-DEV-004: Préstamo inexistente | [PRE-DEV-004](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-004.md) | D-004 | [SCR-PRE-DEV-004](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-004.md) | No ejecutado |
-| CA-HU-020-05 | ESC-PRE-DEV-005: Sin autorización | [PRE-DEV-005](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-005.md) | D-005 | [SCR-PRE-DEV-005](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-005.md) | No ejecutado |
-| CA-HU-020-06 | ESC-PRE-DEV-006: Persistencia tras reinicio | [PRE-DEV-006](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-006.md) | D-006 | [SCR-PRE-DEV-006](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-006.md) | No ejecutado |
+| CA-HU-020-05 / RNF-002 | ESC-PRE-DEV-005: Sin autorización | [PRE-DEV-005](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-005.md) | D-005 | [SCR-PRE-DEV-005](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-005.md) | No ejecutado |
+| CA-HU-020-06 / RNF-003 | ESC-PRE-DEV-006: Persistencia tras reinicio | [PRE-DEV-006](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-006.md) | D-006 | [SCR-PRE-DEV-006](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-006.md) | No ejecutado |
 | RNF-005 / CC-010 | ESC-PRE-DEV-007: Computador y móvil | [PRE-DEV-007](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-007.md) | D-007 | [SCR-PRE-DEV-007](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-007.md) | No ejecutado |
 | RNF-007 / CC-013 | ESC-PRE-DEV-008: Fecha local | [PRE-DEV-008](02_Implementacion/2.4_Casos_de_prueba/PRE-DEV-008.md) | D-008 | [SCR-PRE-DEV-008](02_Implementacion/2.5_Scripts_de_prueba/SCR-PRE-DEV-008.md) | No ejecutado |
 

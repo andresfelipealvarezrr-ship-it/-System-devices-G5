@@ -6,12 +6,12 @@ Estado: diseño documental preparado para revisión. Las cifras cuentan asociaci
 |---|---:|---:|---:|---|
 | HU-018 Registrar préstamo | 7 | 7 | 16 y 16 | Pendiente |
 | HU-019 Consultar panel | 6 | 6 | 17 y 17 | Pendiente |
-| HU-020 Registrar devolución | 6 | 6 | 8 y 8 | Pendiente |
-| HU-021 Marcar vencido | 6 | 6 | 9 y 9 | Pendiente |
-| HU-028 Comunicar errores | 7 | 7 | 14 y 14 | Pendiente |
+| HU-020 Registrar devolución | 6 | 6 | 8 y 8 | Cambios solicitados en #6; propuesta pendiente de confirmación |
+| HU-021 Marcar vencido | 6 | 6 | 9 y 9 | Aprobada versión original en #9; consolidación pendiente |
+| HU-028 Comunicar errores | 7 | 7 | 14 y 14 | Aprobada versión original en #10; consolidación pendiente |
 | **Total** | **32** | **32** | **64 y 64** | **Pendiente** |
 
-Las condiciones de calidad pertinentes están relacionadas en las matrices; su suficiencia debe revisarse. El ambiente de prueba, la preparación de datos y los mecanismos para provocar fallos están pendientes de confirmación. El grupo 4 debe comprobar el banco y registrar sus hallazgos; no hay aprobación registrada.
+Las condiciones de calidad pertinentes están relacionadas en las matrices; su suficiencia debe revisarse. El ambiente de prueba, la preparación de datos y los mecanismos para provocar fallos están pendientes de confirmación. El grupo 4 dejó cambios solicitados en #6 y aprobó las versiones originales de #9 y #10. Esas aprobaciones no equivalen a aprobar el banco consolidado de #14.
 
 ## Documentos para demostrar
 
