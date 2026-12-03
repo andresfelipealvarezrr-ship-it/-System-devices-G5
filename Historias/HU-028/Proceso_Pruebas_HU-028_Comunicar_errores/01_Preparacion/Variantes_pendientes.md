@@ -1,13 +1,3 @@
-# Variantes pendientes de diseño individual · HU-028
+# Revisión de variantes · HU-028
 
-La ficha agrupa alternativas que requieren datos, caso y script verificable por situación. Esta tabla es una lista de trabajo; no equivale a pruebas diseñadas ni ejecutadas.
-
-| Criterio | Variantes a preparar | Comprobación prevista |
-|---|---|---|
-| CA-HU-028-04 | falta de permiso; sesión inválida | Mensajes diferenciados |
-| CA-HU-028-05 | registro inexistente; conflicto | Causa correspondiente sin éxito simulado |
-| CA-HU-028-07 | conexión interrumpida; servicio indisponible | Se comunica el fallo real sin datos inventados |
-| CA-HU-028-02 y 03 | fallo con identificador AT-001; fallo sin identificador | Mostrar identificador recibido o no inventar uno |
-| RNF-008 | comparar respuesta, aviso y registro por identificador | Mismo identificador permite relacionar atención sin revelar secretos |
-
-Consultar con instructor cómo preparar los datos, provocar respuestas y acceder a evidencias sin inventar rutas o comportamientos. Registrar revisión del grupo 4 cuando ocurra.
+Las variantes propuestas se detallan en [escenarios](1.4_Escenarios_de_prueba.md) y [matriz](../02_Implementacion/2.2_Matriz_de_trazabilidad.md). Pendiente que el grupo 4 contraste la cobertura con la ficha, valide datos y detecte situaciones faltantes. Las dudas de ambiente y semántica están en [preguntas al instructor](../../../../Sprint_1/Preguntas_al_Product_Owner.md). Ninguna prueba se ha ejecutado.

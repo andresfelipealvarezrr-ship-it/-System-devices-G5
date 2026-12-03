@@ -1,8 +1,17 @@
-id,preparacion,resultado_previsto
-"D-018-01","Usuario U01 con sesión; equipo E01 disponible.","Préstamo activo a nombre de U01 con fecha; E01 ocupado."
-"D-018-02","Soporte S01 autenticado; U02 activo; E02 disponible.","Préstamo asociado a U02, aunque S01 haya iniciado sesión."
-"D-018-03","U01 autenticado; E03 disponible al seleccionar; otra operación lo ocupa antes de confirmar.","Se rechaza, no hay segundo préstamo y se actualiza la lista de disponibles."
-"D-018-04","Soporte S01; U04 inactivo; E04 disponible.","Rechazo sin asignación ni cambio de disponibilidad de E04."
-"D-018-05","U01 sin sesión vigente; E05 disponible.","Rechazo sin crear préstamo."
-"D-018-06","Lista ya cargada con E06 tipo portátil y E07 tipo monitor; observación de red disponible.","Se filtra el conjunto cargado; no hay consulta nueva por cada cambio."
-"D-018-07","Usuario autorizado; 11 equipos disponibles y datos válidos; contador aislado; reloj visible.","La undécima se rechaza por frecuencia y no crea préstamo; las primeras no se rechazan por límite."
+id,estado_inicial,naturaleza
+D-SOL-001,"Sesión de U01, rol usuario; E01 disponible.",ficticio
+D-SOL-002,S01 es soporte; U02 está activo; E01 disponible.,ficticio
+D-SOL-003,A01 es administrador; U02 activo; E01 disponible.,ficticio
+D-SOL-004,Sesión de U01; E03 ocupado por P03 activo.,ficticio
+D-SOL-005,Sesión válida; E404 representa un identificador confirmado inexistente.,ficticio
+D-SOL-006,Dos sesiones válidas; E01 inicialmente disponible.,ficticio
+D-SOL-007,S01 autenticado; E01 disponible; U404 no existe.,ficticio
+D-SOL-008,S01 autenticado; U03 existe inactivo; E01 disponible.,ficticio
+D-SOL-009,U01 con rol usuario y sesión válida; U02 activo; E01 disponible.,ficticio
+D-SOL-010,Sesión caducada o ausente; E01 disponible.,ficticio
+D-SOL-011,"U01 autenticado; lista cargada con E01 portátil y E02 monitor, ambos disponibles; registro de red visible.",ficticio
+D-SOL-012,Sesión válida; once equipos disponibles; once beneficiarios permitidos o solicitudes válidas; contador aislado.,ficticio
+D-SOL-013,U01 autenticado; E01 disponible; reinicio de ensayo autorizado.,ficticio
+D-SOL-014,U01 autenticado; E01 disponible; navegador y teclado.,ficticio
+D-SOL-015,Dos equipos independientes E01 y E02 disponibles; usuario válido; computador y teléfono de ensayo.,ficticio
+D-SOL-016,Préstamo P01 con instante 2026-12-02T15:00:00Z; acceso al valor del servicio.,ficticio

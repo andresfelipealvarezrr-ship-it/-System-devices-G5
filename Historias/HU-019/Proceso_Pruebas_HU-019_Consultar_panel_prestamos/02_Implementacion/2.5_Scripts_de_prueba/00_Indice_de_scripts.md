@@ -1,10 +1,20 @@
 # Índice de scripts
 
-Diseño preliminar: no ejecutado y sujeto a revisión.
-
-- [SCR-PRE-019-01](SCR-PRE-019-01.md)
-- [SCR-PRE-019-02](SCR-PRE-019-02.md)
-- [SCR-PRE-019-03](SCR-PRE-019-03.md)
-- [SCR-PRE-019-04](SCR-PRE-019-04.md)
-- [SCR-PRE-019-05](SCR-PRE-019-05.md)
-- [SCR-PRE-019-06](SCR-PRE-019-06.md)
+Estado: diseño para revisión; no ejecutado.
+- [SCR-PRE-PAN-001 · Panel autorizado soporte](SCR-PRE-PAN-001.md)
+- [SCR-PRE-PAN-002 · Panel autorizado administración](SCR-PRE-PAN-002.md)
+- [SCR-PRE-PAN-003 · Filtro por estado](SCR-PRE-PAN-003.md)
+- [SCR-PRE-PAN-004 · Filtro por usuario](SCR-PRE-PAN-004.md)
+- [SCR-PRE-PAN-005 · Filtro por equipo](SCR-PRE-PAN-005.md)
+- [SCR-PRE-PAN-006 · Filtro por correo parcial](SCR-PRE-PAN-006.md)
+- [SCR-PRE-PAN-007 · Filtro por tipo](SCR-PRE-PAN-007.md)
+- [SCR-PRE-PAN-008 · Conservar filtros al recargar](SCR-PRE-PAN-008.md)
+- [SCR-PRE-PAN-009 · Rechazo sin sesión](SCR-PRE-PAN-009.md)
+- [SCR-PRE-PAN-010 · Rechazo por perfil usuario](SCR-PRE-PAN-010.md)
+- [SCR-PRE-PAN-011 · Filtro válido sin coincidencias](SCR-PRE-PAN-011.md)
+- [SCR-PRE-PAN-012 · Filtro inválido](SCR-PRE-PAN-012.md)
+- [SCR-PRE-PAN-013 · Fallo de consulta](SCR-PRE-PAN-013.md)
+- [SCR-PRE-PAN-014 · Coherencia con datos persistidos](SCR-PRE-PAN-014.md)
+- [SCR-PRE-PAN-015 · Filtros utilizables por teclado](SCR-PRE-PAN-015.md)
+- [SCR-PRE-PAN-016 · Lectura en computador y móvil](SCR-PRE-PAN-016.md)
+- [SCR-PRE-PAN-017 · Fechas en hora local](SCR-PRE-PAN-017.md)

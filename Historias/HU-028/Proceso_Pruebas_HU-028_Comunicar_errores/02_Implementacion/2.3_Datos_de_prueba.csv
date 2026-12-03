@@ -1,8 +1,15 @@
-id,preparacion,resultado_previsto
-"D-028-01","Formulario con correo ficticio inválido `anaexample.test`; demás campos válidos.","El mensaje junto al campo identifica el problema."
-"D-028-02","Respuesta controlada de fallo con identificador ficticio AT-001 y sin datos secretos.","Aviso comprensible incluye AT-001 y no expone detalles internos."
-"D-028-03","Respuesta controlada de fallo sin identificador.","Se informa el error sin inventar identificador."
-"D-028-04","Un rechazo por falta de permiso y otro por sesión inválida, preparados separadamente.","Cada mensaje distingue su motivo; falta de permiso no se trata como sesión inválida."
-"D-028-05","Una consulta de registro inexistente y una operación en conflicto, preparadas por separado.","Cada aviso comunica el motivo correcto sin anunciar éxito."
-"D-028-06","Operación con límite conocido y contador de prueba aislado.","Aviso informa exceso de intentos sin confundirlo con datos o permisos."
-"D-028-07","Medio autorizado para simular conexión interrumpida y servicio indisponible por separado.","Se informa fallo real sin simular éxito, datos ni lista vacía."
+id,estado_inicial,naturaleza
+D-ERR-001,Formulario de registro de ensayo; correo anaexample.test inválido; demás datos válidos ficticios.,ficticio
+D-ERR-002,Respuesta de error controlada con identificador ficticio AT-001; ambiente autorizado.,ficticio
+D-ERR-003,Respuesta controlada de fallo sin identificador; ambiente autorizado.,ficticio
+D-ERR-004,Sesión vigente de rol usuario; operación restringida de ensayo.,ficticio
+D-ERR-005,Sesión caducada o ausente; operación protegida de ensayo.,ficticio
+D-ERR-006,Identificador ficticio P404 confirmado inexistente; consulta autorizada de ensayo.,ficticio
+D-ERR-007,Préstamo o equipo ficticio en estado que produce conflicto según una regla documentada.,ficticio
+D-ERR-008,Contador de registro aislado; límite de tres solicitudes por minuto; datos ficticios válidos.,ficticio
+D-ERR-009,Ambiente autorizado para interrumpir la conexión de prueba sin afectar otros usuarios.,ficticio
+D-ERR-010,Ambiente autorizado para simular indisponibilidad del servicio.,ficticio
+D-ERR-011,Contraseña exclusivamente ficticia Faro2026Luz; rechazo de ensayo controlado.,ficticio
+D-ERR-012,"Formulario de ensayo, lector de pantalla y error de campo preparado.",ficticio
+D-ERR-013,Error de ensayo preparado; computador y teléfono.,ficticio
+D-ERR-014,Respuesta controlada con identificador AT-001; acceso de lectura autorizado al registro de ensayo.,ficticio

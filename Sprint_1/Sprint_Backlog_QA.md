@@ -4,10 +4,10 @@ Objetivo: diseñar pruebas trazables de préstamos y errores en el alcance acord
 
 | Historia | Issue | Esfuerzo | Responsable | Estado |
 |---|---|---|---|---|
-| HU-018 | #4 | Pendiente | Pendiente | Preparación |
-| HU-019 | #1 | Pendiente | Pendiente | Preparación |
-| HU-020 | #2 | Pendiente | Por confirmar | Borrador |
-| HU-021 | #5 | Pendiente | Pendiente | Borrador |
-| HU-028 | #3 | Pendiente | Pendiente | Borrador |
+| HU-018 | #4 | Pendiente | Pendiente | Diseño para revisión |
+| HU-019 | #1 | Pendiente | Pendiente | Diseño para revisión |
+| HU-020 | #2 | Pendiente | Por confirmar | Diseño para revisión |
+| HU-021 | #5 | Pendiente | Pendiente | Diseño para revisión |
+| HU-028 | #3 | Pendiente | Pendiente | Diseño para revisión |
 
 El Project debe registrar tareas, módulo, iteración y esfuerzo. La revisión independiente y el paso a Hecho requieren la DoD.

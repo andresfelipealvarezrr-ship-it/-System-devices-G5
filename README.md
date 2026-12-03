@@ -6,11 +6,11 @@ Evidencia **GA-220501096-05-EV05**: diseño de pruebas por historia de usuario c
 
 | HU | Carpeta de trabajo | Issue | Estado |
 |---|---|---|---|
-| HU-018 Registrar préstamo | [Proceso de pruebas](Historias/HU-018/Proceso_Pruebas_HU-018_Registrar_prestamo/README.md) | [#4](../../issues/4) | Borrador; revisión y variantes pendientes |
-| HU-019 Consultar panel | [Proceso de pruebas](Historias/HU-019/Proceso_Pruebas_HU-019_Consultar_panel_prestamos/README.md) | [#1](../../issues/1) | Borrador; conciliar diseño adicional y revisar |
-| HU-020 Registrar devolución | [Proceso de pruebas](Historias/HU-020/README.md) | [#2](../../issues/2) | Diseño inicial; revisión pendiente |
-| HU-021 Marcar vencido | [Proceso de pruebas](Historias/HU-021/Proceso_Pruebas_HU-021_Marcar_prestamo_vencido/README.md) | [#5](../../issues/5) | Borrador; calidad pendiente |
-| HU-028 Comunicar errores | [Proceso de pruebas](Historias/HU-028/Proceso_Pruebas_HU-028_Comunicar_errores/README.md) | [#3](../../issues/3) | Borrador; variantes y calidad pendientes |
+| HU-018 Registrar préstamo | [Proceso de pruebas](Historias/HU-018/Proceso_Pruebas_HU-018_Registrar_prestamo/README.md) | [#4](../../issues/4) | Diseño para revisión; 16 casos |
+| HU-019 Consultar panel | [Proceso de pruebas](Historias/HU-019/Proceso_Pruebas_HU-019_Consultar_panel_prestamos/README.md) | [#1](../../issues/1) | Diseño para revisión; 17 casos |
+| HU-020 Registrar devolución | [Proceso de pruebas](Historias/HU-020/README.md) | [#2](../../issues/2) | Diseño para revisión; 8 casos |
+| HU-021 Marcar vencido | [Proceso de pruebas](Historias/HU-021/Proceso_Pruebas_HU-021_Marcar_prestamo_vencido/README.md) | [#5](../../issues/5) | Diseño para revisión; 9 casos |
+| HU-028 Comunicar errores | [Proceso de pruebas](Historias/HU-028/Proceso_Pruebas_HU-028_Comunicar_errores/README.md) | [#3](../../issues/3) | Diseño para revisión; 14 casos |
 
 Cada carpeta conserva los insumos de la rama correspondiente. Los archivos requieren contraste con las fichas originales y revisión independiente. La existencia de una matriz no demuestra cobertura completa.
 
@@ -28,4 +28,4 @@ Cada carpeta conserva los insumos de la rama correspondiente. Los archivos requi
 
 ## Estado real
 
-Los datos son ficticios; no se registra ejecución de pruebas. Los criterios de calidad, las variantes y los scripts necesitan revisión. El grupo 4 debe revisar el trabajo del grupo 5; las revisiones registradas y pendientes del grupo 1 aparecen en el documento enlazado arriba. La integración final se hace cuando corresponda según la guía y los acuerdos del equipo.
+Los datos son ficticios; no se registra ejecución de pruebas. Los criterios de calidad, las variantes y los scripts necesitan revisión independiente. El grupo 4 debe revisar el trabajo del grupo 5; las revisiones registradas y pendientes del grupo 1 aparecen en el documento enlazado arriba. La integración final se hace cuando corresponda según la guía y los acuerdos del equipo.

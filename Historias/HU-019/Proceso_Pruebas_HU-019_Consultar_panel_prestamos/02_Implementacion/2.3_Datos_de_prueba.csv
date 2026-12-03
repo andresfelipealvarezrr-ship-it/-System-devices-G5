@@ -1,7 +1,18 @@
-id,preparacion,resultado_previsto
-"D-019-01","Soporte S01; préstamos P01 activo, P02 vencido y P03 devuelto con beneficiarios y equipos distintos.","Se identifican usuario y dispositivo de cada registro y los contadores corresponden a los estados guardados."
-"D-019-02","P01 activo de Ana, portátil; P02 vencido de Bruno, monitor; correos ficticios distintos.","Cada consulta devuelve solo coincidencias; no modifica registros."
-"D-019-03","Soporte autorizado y filtro estado activo aplicado con coincidencias conocidas.","Se recuperan filtros y resultados de la dirección mientras conserva permiso."
-"D-019-04","U01 con rol usuario y navegador sin sesión en dos recorridos.","Sin sesión se solicita ingreso; con usuario se informa acceso no permitido; no se muestran datos ni ejecuta operación restringida."
-"D-019-05","Soporte autorizado; registro solo para Ana; filtro válido por usuario Bruno sin préstamos.","Se informa ausencia de resultados, sin presentarla como fallo."
-"D-019-06","Soporte autorizado; medio aprobado para filtro inválido y fallo de consulta.","Se informa el error correspondiente sin simular lista vacía ni inventar préstamos."
+id,estado_inicial,naturaleza
+D-PAN-001,"S01 soporte; P01 activo de Ana E01 portátil, P02 vencido de Bruno E02 monitor, P03 devuelto de Carla E03 portátil.",ficticio
+D-PAN-002,"A01 administrador; P01 activo, P02 vencido y P03 devuelto con usuarios y equipos identificables.",ficticio
+D-PAN-003,S01; P01 activo y P02 vencido.,ficticio
+D-PAN-004,S01; P01 de Ana y P02 de Bruno.,ficticio
+D-PAN-005,S01; P01 asociado a E01 y P02 asociado a E02.,ficticio
+D-PAN-006,S01; Ana usa ana@dsqa.test y Bruno bruno@dsqa.test; P01 y P02 respectivamente.,ficticio
+D-PAN-007,S01; P01 asociado a portátil E01 y P02 a monitor E02.,ficticio
+D-PAN-008,S01; aplicar filtro activo con P01 como coincidencia.,ficticio
+D-PAN-009,Navegador sin sesión; panel contiene datos ficticios.,ficticio
+D-PAN-010,U01 con sesión de usuario; panel contiene datos ficticios.,ficticio
+D-PAN-011,S01; U02 Bruno existe sin préstamos; P01 pertenece a Ana.,ficticio
+D-PAN-012,S01; mecanismo autorizado para enviar un filtro inválido pendiente de confirmar.,ficticio
+D-PAN-013,S01; mecanismo autorizado para simular fallo del servicio pendiente de confirmar.,ficticio
+D-PAN-014,"S01; P01 activo asociado a E01 ocupado, con consulta autorizada del registro guardado.",ficticio
+D-PAN-015,S01; registros y filtros cargados; teclado.,ficticio
+D-PAN-016,S01; registros y contadores conocidos; computador y teléfono.,ficticio
+D-PAN-017,P01 con instante conocido 2026-12-02T15:00:00Z; acceso autorizado al valor original.,ficticio

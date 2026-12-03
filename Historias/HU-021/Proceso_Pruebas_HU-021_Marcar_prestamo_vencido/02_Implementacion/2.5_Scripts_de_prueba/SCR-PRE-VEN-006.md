@@ -12,3 +12,5 @@
 **Estado final previsto:** El sistema no calcula ni aplica automáticamente una fecha de vencimiento.
 
 Estado: no ejecutado. Si falta el ambiente o el mecanismo autorizado para realizar un paso, registrar bloqueo al intentar la ejecución; no inventar evidencias.
+
+**Límite de observación:** una consulta puntual no prueba la ausencia de vencimiento automático en todos los momentos. El intervalo y la forma de observación deben acordarse con el instructor (PA-11).

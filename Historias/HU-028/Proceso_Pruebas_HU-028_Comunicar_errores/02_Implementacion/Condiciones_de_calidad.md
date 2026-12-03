@@ -1,7 +1,3 @@
-# Condiciones de calidad HU-028
+# Condiciones de calidad · HU-028
 
-Estado: propuesta de cobertura; sin ejecución ni revisión. Se enlistan únicamente condiciones que se indican en la ficha. No representa cobertura completada.
-
-RNF-001: provocar un rechazo usando una contraseña ficticia y comprobar que no aparece en mensajes ni respuesta visible. RNF-004: mediante lector de pantalla comprobar identificación de error de campo y anuncio de notificación; RNF-005: comprobar legibilidad de errores en computador y móvil. RNF-006: comprobar aviso de exceso con el límite de operación especificado; RNF-008: comparar identificador recibido, aviso y registro de atención, y comprobar que no se inventa cuando falta. Datos, scripts y mecanismo de cada recorrido pendientes.
-
-Para ejecutar se requiere ambiente autorizado y métodos de preparación, inspección y restablecimiento confirmados. Si no se dispone, registrar bloqueo.
+Condiciones indicadas por la ficha: RNF-001, RNF-004, RNF-005, RNF-006 y RNF-008. Los escenarios propuestos están vinculados en la [matriz](2.2_Matriz_de_trazabilidad.md). Su sola presencia en la matriz no confirma revisión ni ejecución. Deben validarse datos, herramientas y mecanismos de observación con el instructor y el grupo revisor.

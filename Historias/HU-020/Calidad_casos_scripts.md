@@ -10,7 +10,7 @@ Estado: diseño preliminar, no ejecutado. Previamente confirmar ambiente, dispos
 4. Registrar el tipo de dispositivo y resultado observado en una ejecución real. Si algún control no se puede utilizar o leer, documentar el fallo; si falta ambiente, registrar bloqueo.
 
 ## PRE-DEV-008 / SCR-PRE-DEV-008 · Fecha y hora local
-**Referencia:** RNF-007, CA-CC-013; HU-020. **Dato:** P-08 devuelto con instante de devolución T-08 conocido obtenido del servicio; zonas America/Bogota y Europe/Madrid. **Precondición:** acceso autorizado al instante registrado y posibilidad de consultar la visualización en ambas zonas.
+**Referencia:** RNF-007, CC-013; HU-020. **Dato:** P-08 devuelto con instante de devolución T-08 conocido obtenido del servicio; zonas America/Bogota y Europe/Madrid. **Precondición:** acceso autorizado al instante registrado y posibilidad de consultar la visualización en ambas zonas.
 1. Registrar T-08 y su zona original sin modificarlo.
 2. Consultar P-08 con la primera zona configurada; anotar fecha y hora visibles.
 3. Repetir en la segunda zona; anotar fecha y hora visibles.

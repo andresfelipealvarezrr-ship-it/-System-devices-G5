@@ -1,7 +1,3 @@
-# Condiciones de calidad HU-018
+# Condiciones de calidad · HU-018
 
-Estado: propuesta de cobertura; sin ejecución ni revisión. Se enlistan únicamente condiciones que se indican en la ficha. No representa cobertura completada.
-
-RNF-002: comprobar que una sesión inválida rechaza la creación y que el flujo limita beneficiarios según el rol (PRE-018-04 y 05). RNF-003: después de una creación aceptada, comprobar préstamo activo y equipo ocupado como resultado coherente; reiniciar servicio de ensayo autorizado y consultar ambos. RNF-004: recorrer selección y confirmación únicamente con teclado y verificar etiquetas y avisos. RNF-005: repetir consulta y confirmación en computador y teléfono con equipos distintos. RNF-006: comprobar décima y undécima solicitud en la misma ventana (PRE-018-07). RNF-007: comparar fecha en español y hora local con el instante del servicio en dos zonas. Datos, scripts y mecanismo de cada recorrido pendientes.
-
-Para ejecutar se requiere ambiente autorizado y métodos de preparación, inspección y restablecimiento confirmados. Si no se dispone, registrar bloqueo.
+Condiciones indicadas por la ficha: RNF-002, RNF-003, RNF-004, RNF-005, RNF-006 y RNF-007. Los escenarios propuestos están vinculados en la [matriz](2.2_Matriz_de_trazabilidad.md). Su sola presencia en la matriz no confirma revisión ni ejecución. Deben validarse datos, herramientas y mecanismos de observación con el instructor y el grupo revisor.

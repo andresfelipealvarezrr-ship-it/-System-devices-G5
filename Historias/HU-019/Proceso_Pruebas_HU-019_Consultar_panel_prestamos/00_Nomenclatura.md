@@ -1,3 +1,3 @@
-# Nomenclatura provisional
+# Nomenclatura · HU-019
 
-Criterio CA-HU-019-NN; caso PRE-019-NN; script SCR-019-NN; dato D-019-NN. Pendiente acordar códigos de módulo y función únicos conforme a la guía, antes de integrar. Los identificadores actuales corresponden al banco preliminar.
+PRE: módulo préstamos y errores; PAN: función de esta historia. ESC-PRE-PAN-001 es escenario; PRE-PAN-001 caso; SCR-PRE-PAN-001 script; D-PAN-001 datos. Caso y script comparten consecutivo. Los identificadores PRE-019 anteriores se mantienen como borrador histórico y no constituyen la matriz vigente.
