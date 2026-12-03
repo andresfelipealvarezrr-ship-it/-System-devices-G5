@@ -1,0 +1,8 @@
+id,preparacion,resultado_previsto
+"D-028-01","Formulario con correo ficticio inválido `anaexample.test`; demás campos válidos.","El mensaje junto al campo identifica el problema."
+"D-028-02","Respuesta controlada de fallo con identificador ficticio AT-001 y sin datos secretos.","Aviso comprensible incluye AT-001 y no expone detalles internos."
+"D-028-03","Respuesta controlada de fallo sin identificador.","Se informa el error sin inventar identificador."
+"D-028-04","Un rechazo por falta de permiso y otro por sesión inválida, preparados separadamente.","Cada mensaje distingue su motivo; falta de permiso no se trata como sesión inválida."
+"D-028-05","Una consulta de registro inexistente y una operación en conflicto, preparadas por separado.","Cada aviso comunica el motivo correcto sin anunciar éxito."
+"D-028-06","Operación con límite conocido y contador de prueba aislado.","Aviso informa exceso de intentos sin confundirlo con datos o permisos."
+"D-028-07","Medio autorizado para simular conexión interrumpida y servicio indisponible por separado.","Se informa fallo real sin simular éxito, datos ni lista vacía."
