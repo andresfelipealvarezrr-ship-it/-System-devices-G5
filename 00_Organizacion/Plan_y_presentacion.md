@@ -1,44 +1,56 @@
-# Grupo 5 · Organización y presentación
+# Grupo 5 · Organización del trabajo y presentación
 
-Documento de trabajo propuesto, pendiente de acuerdo real del equipo. No registra asistencia, revisiones ni aprobaciones que no hayan ocurrido.
+Plan para un equipo de dos integrantes. Este documento propone responsabilidades y actividades; no afirma que haya ocurrido una revisión, aprobación o ejecución antes de que quede registrada en GitHub.
 
-## Reparto propuesto para cuatro personas
+## Integrantes y revisión
 
-| Integrante | Historias | PR |
+| Integrante | Responsabilidad en esta entrega |
+|---|---|
+| Luis Miguel Montalvo (`miguel-montalvo1991`) | Responsable de HU-018: preparar su análisis, casos y trazabilidad; mantener la estructura común del proceso. |
+| Andrés Felipe Álvarez (`andresfelipealvarezrr-ship-it`) | Responsable de HU-019 y revisor par de HU-018: revisar el pull request, dejar observaciones y aprobarlo solo si considera que cumple lo acordado. |
+
+La revisión debe ser independiente. La solicitud de revisión no equivale a aprobación; el estado válido será el que aparezca en GitHub.
+
+## Alcance
+
+Esta entrega organiza el proceso de pruebas y prepara el diseño documental de HU-018 Registrar un préstamo y HU-019 Consultar el panel de préstamos. Las fichas originales y matrices iniciales están en `Historias/HU-018` y `Historias/HU-019`; los diseños derivados se guardan en `01_Preparacion`.
+
+Quedan fuera de esta entrega la ejecución contra una aplicación, las capturas de resultados reales y la evaluación de una corrida. El repositorio no contiene la aplicación ni un ambiente desplegado. Por eso, los casos conservan el estado pendiente de ejecución.
+
+## Reparto de trabajo propuesto
+
+| Actividad | Responsable | Revisión |
 |---|---|---|
-| Andrés | HU-020 · Devolución | [#6](../../pull/6) |
-| Luis Miguel Montalvo | HU-018 · Registrar préstamo | [#7](../../pull/7) |
-| Integrante 3 por confirmar | HU-019 · Panel de préstamos | [#8](../../pull/8) |
-| Integrante 4 por confirmar | HU-021 · Marcar vencido y HU-028 · Errores | [#9](../../pull/9), [#10](../../pull/10) |
+| Flujo metodológico, nomenclatura, portada y estructura de carpetas | Luis Miguel Montalvo | Andrés Felipe Álvarez |
+| Diseño y trazabilidad HU-018 | Luis Miguel Montalvo | Andrés Felipe Álvarez |
+| Diseño y trazabilidad HU-019 | Andrés Felipe Álvarez | Luis Miguel Montalvo |
+| Confirmación de criterios y aceptación del reparto | Ambos integrantes | Acuerdo en el PR o en la planificación del equipo |
 
-Este es un reparto para exponer; la autoría en GitHub corresponde a los commits y PR reales. Cada persona debe revisar y comprender lo que presenta y registrar sus propias tareas y aportes. Grupo 4 revisa al grupo 5; grupo 5 revisa al grupo 1.
+Este reparto aplica al conjunto documental de este pull request. Las historias adicionales del repositorio conservan su propio seguimiento y sus PR existentes.
 
 ## Riesgos iniciales
 
-| Riesgo | Impacto | Probabilidad | Historia |
-|---|---|---|---|
-| Asignar equipo ocupado o a persona no permitida | Alto | Por acordar | HU-018 |
-| Mostrar información a un rol sin permiso o filtros incorrectos | Alto | Por acordar | HU-019 |
-| Liberar equipo o perder historial indebidamente | Alto | Por acordar | HU-020 |
-| Confundir vencido con devolución o restringir servicio público | Alto | Por acordar | HU-021 |
-| Aviso equívoco o exposición de datos sensibles | Alto | Por acordar | HU-028 |
+| Riesgo | Impacto | Acción de tratamiento |
+|---|---|---|
+| Registrar dos préstamos vigentes para el mismo equipo o asignar un beneficiario no permitido (HU-018). | Alto | Trazar conflictos, permisos y validación al confirmar hacia casos negativos. |
+| Exponer el panel a un rol no autorizado o mostrar filtros/resultados incoherentes (HU-019). | Alto | Cubrir acceso por rol, filtros, URL, consistencia y fallos de consulta. |
+| No disponer de aplicación, cuentas y datos del ambiente. | Impide ejecutar y recoger evidencia real. | Mantener los casos como pendientes y documentar los recursos requeridos antes de iniciar ejecución. |
 
-## Alcance, preparación y terminado
+## Criterios de preparación y terminado
 
-Alcance propuesto: diseño de casos funcionales y condiciones de calidad de cinco historias. No se ha aprobado ejecución ni existe evidencia de corridas.
+**Preparado para revisar:** fichas fuente disponibles; criterios y dependencias identificados; escenarios y casos enlazados con criterios; datos ficticios y riesgos descritos; dudas que impiden diseñar señaladas.
 
-DoR propuesto: ficha y criterios disponibles; dependencias identificadas; dudas que impiden diseñar resueltas o delimitadas. DoD propuesto: criterios y RNF aplicables trazables hasta casos y scripts reproducibles; datos ficticios y ambiente definidos o bloqueos documentados; revisión independiente resuelta; archivos integrados y enlaces accesibles. Estos acuerdos requieren validación del equipo.
+**Terminado para esta entrega:** estructura y enlaces comprobados; documentos de HU-018 y HU-019 trazables; observaciones del revisor resueltas o registradas; PR revisado. La ejecución y evaluación no forman parte del terminado documental.
 
 ## Sprint y tablero
 
 Objetivo propuesto: diseñar y revisar pruebas de préstamos y errores. La capacidad real, horas de cada persona, estimaciones, selección final y fechas están pendientes. Crear Project con estados Pendiente, En curso, En revisión, Hecho; enlazar issues y asignar responsables reales. No marcar Hecho sin cumplir DoD.
 
-## Guion propuesto · 15 minutos
+## Presentación sugerida · 8 minutos
 
-1. Integrante 2 — HU-018 (3 min): presentar petición para sí mismo y riesgo de equipo ocupado; mostrar criterio, matriz, datos y script.
-2. Integrante 3 — HU-019 (3 min): consulta autorizada y acceso restringido; explicar filtros y protección del panel.
-3. Andrés — HU-020 (3 min): devolución activa y repetida; mostrar [guion detallado](https://github.com/andresfelipealvarezrr-ship-it/ProyectoProfeNavia/blob/qa/hu-020/Historias/HU-020/Guion_Andres.md).
-4. Integrante 4 — HU-021 y HU-028 (4 min): diferenciar vencido de devuelto y explicar avisos según el fallo; servicio público no concede acceso al panel.
-5. Cierre (2 min): indicar estado real de revisión, preguntas al cliente, acuerdos, responsable y fecha. Mostrar un cambio real si existe; de lo contrario indicar revisión pendiente.
+1. **Luis (2 min):** presentar el propósito, el árbol de carpetas y el flujo de cuatro fases.
+2. **Luis (2 min):** explicar HU-018 con el escenario de préstamo propio, conflicto de equipo y vínculo entre criterio y caso.
+3. **Andrés (2 min):** explicar HU-019 con permisos, filtros y recuperación de la consulta desde la URL.
+4. **Ambos (2 min):** mostrar la trazabilidad, los riesgos, el estado real del PR y qué queda pendiente por falta de ambiente.
 
-Cada intervención debe abrir la ficha, señalar criterio, matriz, datos, caso, script y resultado esperado. No presentar una expectativa como resultado observado. Pregunta al cliente: ¿qué situación frecuente o consecuencia de un fallo falta en estos escenarios?
+Durante la exposición, distinguir el resultado esperado del resultado observado. No presentar pruebas documentadas como pruebas ejecutadas.
