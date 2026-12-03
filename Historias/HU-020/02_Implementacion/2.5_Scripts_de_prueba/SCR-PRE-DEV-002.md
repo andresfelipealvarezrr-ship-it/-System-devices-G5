@@ -1,12 +1,14 @@
-# SCR-PRE-DEV-002
+# SCR-PRE-DEV-002 · Devolver un préstamo vencido
 
-Estado: diseño preliminar; no ejecutado.
+[Caso PRE-DEV-002](../2.4_Casos_de_prueba/PRE-DEV-002.md) · [Datos](../../Matriz_y_datos.md) · [Ambiente](../2.6_Ambiente_de_pruebas.md)
 
-## PRE-DEV-002 / SCR-PRE-DEV-002 — Devolución vencida
-**Criterio:** CA-HU-020-02. **Dato:** D-002. **Precondición:** A-01 con sesión; P-02 vencido y E-02 ocupado.
-1. Abrir el panel y localizar P-02; verificar estado vencido y su dispositivo.
-2. Seleccionar Devolver; consultar P-02 y comprobar estado devuelto y fecha de devolución registrada.
-3. Consultar inventario antes de una nueva asignación; comprobar que E-02 está disponible.
+**Preparación:** D-002. A-01 con sesión autorizada; P-02 vencido y E-02 ocupado. Estado: no ejecutado.
 
+| Paso | Acción o verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Abrir el panel y localizar P-02. | P-02 aparece vencido y asociado a E-02. |
+| 2 | Seleccionar Devolver para P-02. | Se procesa la operación para ese préstamo. |
+| 3 | Consultar P-02. | P-02 queda devuelto y registra fecha de devolución. |
+| 4 | Consultar E-02 antes de una nueva asignación. | E-02 está disponible. |
 
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
+**Estado final previsto:** El préstamo queda devuelto con fecha y el equipo vuelve a estar disponible. Si no hay acceso al ambiente o al mecanismo autorizado, registrar bloqueo únicamente al intentar ejecutar.

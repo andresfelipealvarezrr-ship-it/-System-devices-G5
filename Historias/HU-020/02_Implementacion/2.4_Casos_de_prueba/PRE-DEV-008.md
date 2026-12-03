@@ -1,16 +1,16 @@
-# PRE-DEV-008
+# PRE-DEV-008 · Comprobar fecha de devolución en dos zonas
 
-Estado: diseño preliminar; no ejecutado.
+[Matriz y datos](../../Matriz_y_datos.md) · [Script SCR-PRE-DEV-008](../2.5_Scripts_de_prueba/SCR-PRE-DEV-008.md) · [Ficha HU-020](../../Ficha_original.md)
 
-## PRE-DEV-008 / SCR-PRE-DEV-008 · Fecha y hora local
-**Referencia:** RNF-007, CA-CC-013; HU-020. **Dato:** P-08 devuelto con instante de devolución T-08 conocido obtenido del servicio; zonas America/Bogota y Europe/Madrid. **Precondición:** acceso autorizado al instante registrado y posibilidad de consultar la visualización en ambas zonas.
-1. Registrar T-08 y su zona original sin modificarlo.
-2. Consultar P-08 con la primera zona configurada; anotar fecha y hora visibles.
-3. Repetir en la segunda zona; anotar fecha y hora visibles.
-4. Verificar que ambas presentaciones están en español, corresponden a la hora local de cada zona y representan el mismo instante T-08. Si no se puede determinar la zona o consultar el instante, registrar bloqueo.
+| Elemento | Contenido |
+|---|---|
+| Objetivo | Comprobar fecha de devolución en dos zonas. |
+| Criterio o condición | RNF-007 / CC-013 |
+| Escenario | ESC-PRE-DEV-008 |
+| Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
+| Datos y precondiciones | D-008: P-08 devuelto; instante ficticio del servicio 2026-12-02T15:00:00Z; acceso al valor original y dos zonas. |
+| Acción | Consultar el script asociado. |
+| Resultado esperado | Las dos presentaciones en español corresponden a la hora local y representan el mismo instante del servicio. |
+| Estado | Diseño por revisar; no ejecutado. |
 
-
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
-
-
-**Dato D-008 propuesto:** fecha original `2026-12-02T15:00:00Z`; consultar en `America/Bogota` (2 de diciembre de 2026, 10:00) y `Europe/Madrid` (2 de diciembre de 2026, 16:00). Comprobar la conversión y presentación en español. Se necesita confirmar el mecanismo de configuración de zonas y acceso al instante del servicio.
+Preparación de datos, ambiente y mecanismos de prueba por confirmar. No se infieren rutas, códigos de respuesta o mensajes textuales.

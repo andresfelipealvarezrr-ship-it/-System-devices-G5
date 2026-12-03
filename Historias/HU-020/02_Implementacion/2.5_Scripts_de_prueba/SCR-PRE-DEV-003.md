@@ -1,12 +1,13 @@
-# SCR-PRE-DEV-003
+# SCR-PRE-DEV-003 · Impedir una segunda devolución
 
-Estado: diseño preliminar; no ejecutado.
+[Caso PRE-DEV-003](../2.4_Casos_de_prueba/PRE-DEV-003.md) · [Datos](../../Matriz_y_datos.md) · [Ambiente](../2.6_Ambiente_de_pruebas.md)
 
-## PRE-DEV-003 / SCR-PRE-DEV-003 — Devolución repetida
-**Criterio:** CA-HU-020-03. **Dato:** D-003. **Precondición:** P-03 devuelto; registrar fecha F-03 y datos de historial antes del intento.
-1. Consultar P-03 y anotar fecha y datos existentes.
-2. Intentar devolver P-03 nuevamente mediante el mecanismo disponible y autorizado; verificar aviso de que ya fue devuelto. Si la interfaz impide el intento y no hay otra vía documentada, registrar bloqueo y pedir aclaración.
-3. Consultar de nuevo P-03; comprobar que F-03 y datos anteriores permanecen iguales.
+**Preparación:** D-003. S-01 autorizado; P-03 devuelto; fecha previa F-03 conocida. Estado: no ejecutado.
 
+| Paso | Acción o verificación | Resultado esperado |
+|---:|---|---|
+| 1 | Consultar P-03 y registrar su fecha y datos previos. | P-03 figura devuelto con F-03 y conserva sus datos. |
+| 2 | Intentar devolver de nuevo P-03 mediante el mecanismo autorizado. | Se informa que el préstamo ya fue devuelto. |
+| 3 | Consultar otra vez P-03. | La fecha y los datos previos no cambian. |
 
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
+**Estado final previsto:** Se informa que ya fue devuelto y se conservan la fecha y los datos anteriores. Si no hay acceso al ambiente o al mecanismo autorizado, registrar bloqueo únicamente al intentar ejecutar.

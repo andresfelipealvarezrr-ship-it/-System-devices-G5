@@ -1,12 +1,16 @@
-# PRE-DEV-003
+# PRE-DEV-003 · Impedir una segunda devolución
 
-Estado: diseño preliminar; no ejecutado.
+[Matriz y datos](../../Matriz_y_datos.md) · [Script SCR-PRE-DEV-003](../2.5_Scripts_de_prueba/SCR-PRE-DEV-003.md) · [Ficha HU-020](../../Ficha_original.md)
 
-## PRE-DEV-003 / SCR-PRE-DEV-003 — Devolución repetida
-**Criterio:** CA-HU-020-03. **Dato:** D-003. **Precondición:** P-03 devuelto; registrar fecha F-03 y datos de historial antes del intento.
-1. Consultar P-03 y anotar fecha y datos existentes.
-2. Intentar devolver P-03 nuevamente mediante el mecanismo disponible y autorizado; verificar aviso de que ya fue devuelto. Si la interfaz impide el intento y no hay otra vía documentada, registrar bloqueo y pedir aclaración.
-3. Consultar de nuevo P-03; comprobar que F-03 y datos anteriores permanecen iguales.
+| Elemento | Contenido |
+|---|---|
+| Objetivo | Impedir una segunda devolución. |
+| Criterio o condición | CA-HU-020-03 |
+| Escenario | ESC-PRE-DEV-003 |
+| Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
+| Datos y precondiciones | D-003: S-01 autorizado; P-03 devuelto; fecha previa F-03 conocida. |
+| Acción | Consultar el script asociado. |
+| Resultado esperado | Se informa que ya fue devuelto y se conservan la fecha y los datos anteriores. |
+| Estado | Diseño por revisar; no ejecutado. |
 
-
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
+Preparación de datos, ambiente y mecanismos de prueba por confirmar. No se infieren rutas, códigos de respuesta o mensajes textuales.

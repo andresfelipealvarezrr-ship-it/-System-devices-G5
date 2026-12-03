@@ -1,12 +1,16 @@
-# PRE-DEV-005
+# PRE-DEV-005 · Impedir devolución sin autorización
 
-Estado: diseño preliminar; no ejecutado.
+[Matriz y datos](../../Matriz_y_datos.md) · [Script SCR-PRE-DEV-005](../2.5_Scripts_de_prueba/SCR-PRE-DEV-005.md) · [Ficha HU-020](../../Ficha_original.md)
 
-## PRE-DEV-005 / SCR-PRE-DEV-005 — Permisos insuficientes
-**Criterio:** CA-HU-020-05. **Dato:** D-005. **Precondición:** P-05 activo, E-05 ocupado; disponer de sesión U-05 y de una variante sin sesión.
-1. Registrar estado inicial de P-05/E-05 con un perfil autorizado y cerrar esa sesión.
-2. Con U-05 intentar la devolución por la vía de prueba autorizada; comprobar que la operación se impide. Repetir con la variante sin sesión.
-3. Con perfil autorizado, consultar P-05/E-05; comprobar que ambos conservan su estado inicial. Si no puede intentarse la operación en el ambiente, registrar bloqueo y solicitar aclaración.
+| Elemento | Contenido |
+|---|---|
+| Objetivo | Impedir devolución sin autorización. |
+| Criterio o condición | CA-HU-020-05 |
+| Escenario | ESC-PRE-DEV-005 |
+| Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
+| Datos y precondiciones | D-005: P-05 activo y E-05 ocupado; un usuario U-05 y una variante sin sesión, en datos aislados. |
+| Acción | Consultar el script asociado. |
+| Resultado esperado | Sin perfil autorizado o sin sesión se impide la operación sin modificar el préstamo ni el dispositivo. |
+| Estado | Diseño por revisar; no ejecutado. |
 
-
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
+Preparación de datos, ambiente y mecanismos de prueba por confirmar. No se infieren rutas, códigos de respuesta o mensajes textuales.

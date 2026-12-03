@@ -1,12 +1,16 @@
-# PRE-DEV-006
+# PRE-DEV-006 · Conservar devolución tras reinicio
 
-Estado: diseño preliminar; no ejecutado.
+[Matriz y datos](../../Matriz_y_datos.md) · [Script SCR-PRE-DEV-006](../2.5_Scripts_de_prueba/SCR-PRE-DEV-006.md) · [Ficha HU-020](../../Ficha_original.md)
 
-## PRE-DEV-006 / SCR-PRE-DEV-006 — Persistencia tras reinicio
-**Criterio:** CA-HU-020-06; RNF-003. **Dato:** D-006. **Precondición:** S-01 con sesión, P-06 activo y E-06 ocupado; reinicio autorizado del servicio de prueba.
-1. Devolver P-06 y comprobar que queda devuelto, registra fecha, conserva historial y libera E-06.
-2. Guardar los valores observados y reiniciar el servicio de prueba mediante el procedimiento autorizado.
-3. Consultar P-06, su historial y E-06 sin realizar una nueva asignación; verificar que se conservan estado devuelto, fecha e historial y que E-06 continúa disponible. Si no se autoriza el reinicio, registrar bloqueo.
+| Elemento | Contenido |
+|---|---|
+| Objetivo | Conservar devolución tras reinicio. |
+| Criterio o condición | CA-HU-020-06 |
+| Escenario | ESC-PRE-DEV-006 |
+| Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
+| Datos y precondiciones | D-006: S-01 autorizado; P-06 activo; E-06 ocupado; reinicio de servicio de prueba autorizado. |
+| Acción | Consultar el script asociado. |
+| Resultado esperado | Se conservan estado devuelto, fecha, historial y disponibilidad. |
+| Estado | Diseño por revisar; no ejecutado. |
 
-
-Ver [datos y matriz](../../Matriz_y_datos.md) y [ambiente](../../Revision_y_ambiente.md).
+Preparación de datos, ambiente y mecanismos de prueba por confirmar. No se infieren rutas, códigos de respuesta o mensajes textuales.
