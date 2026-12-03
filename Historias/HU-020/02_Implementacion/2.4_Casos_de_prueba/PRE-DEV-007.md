@@ -9,7 +9,7 @@
 | Escenario | ESC-PRE-DEV-007 |
 | Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
 | Datos y precondiciones | D-007: Soporte S-07; P-07A y P-07B activos e independientes; E-07A y E-07B ocupados. |
-| Acción | Consultar el script asociado. |
+| Acción | Registrar devoluciones independientes usando computador y teléfono. |
 | Resultado esperado | La acción y su resultado se leen y usan en computador y teléfono, sin texto cortado ni acciones ocultas. |
 | Estado | Diseño por revisar; no ejecutado. |
 

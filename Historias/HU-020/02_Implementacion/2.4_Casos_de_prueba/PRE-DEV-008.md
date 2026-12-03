@@ -9,7 +9,7 @@
 | Escenario | ESC-PRE-DEV-008 |
 | Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
 | Datos y precondiciones | D-008: P-08 devuelto; instante ficticio del servicio 2026-12-02T15:00:00Z; acceso al valor original y dos zonas. |
-| Acción | Consultar el script asociado. |
+| Acción | Consultar la fecha de devolución en dos zonas horarias y compararla con el instante registrado. |
 | Resultado esperado | Las dos presentaciones en español corresponden a la hora local y representan el mismo instante del servicio. |
 | Estado | Diseño por revisar; no ejecutado. |
 

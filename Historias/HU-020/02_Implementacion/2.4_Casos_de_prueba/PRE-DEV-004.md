@@ -9,7 +9,7 @@
 | Escenario | ESC-PRE-DEV-004 |
 | Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
 | Datos y precondiciones | D-004: S-01 autorizado; P-404 inexistente; P-04 y E-04 existentes como control. |
-| Acción | Consultar el script asociado. |
+| Acción | Intentar devolver P-404, que no existe, y revisar los registros de control. |
 | Resultado esperado | No se modifican el préstamo de control ni la disponibilidad del equipo. |
 | Estado | Diseño por revisar; no ejecutado. |
 

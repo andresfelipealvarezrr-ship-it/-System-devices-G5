@@ -6,8 +6,13 @@
 
 | Paso | Acción o verificación | Resultado esperado |
 |---:|---|---|
-| 1 | Devolver P-06 y consultar préstamo, historial y equipo. | P-06 queda devuelto con fecha, historial conservado y E-06 disponible. |
-| 2 | Registrar los valores observados y reiniciar el servicio de prueba. | El servicio vuelve a estar disponible. |
-| 3 | Sin asignar nuevamente E-06, consultar préstamo, historial y equipo. | Se conservan estado devuelto, fecha, historial y disponibilidad. |
+| 1 | Consultar P-06 antes de la devolución. | P-06 está activo y asociado a E-06. |
+| 2 | Consultar E-06 en inventario. | E-06 está ocupado. |
+| 3 | Registrar la devolución de P-06. | La operación de devolución se registra. |
+| 4 | Consultar P-06 y su historial; anotar estado, fecha y vínculos. | P-06 está devuelto, tiene fecha y conserva su historial. |
+| 5 | Consultar E-06; anotar su disponibilidad. | E-06 está disponible. |
+| 6 | Reiniciar el servicio de pruebas con autorización. | El servicio vuelve a estar disponible. |
+| 7 | Consultar P-06 y su historial de nuevo. | Estado, fecha y vínculos coinciden con los anotados. |
+| 8 | Consultar E-06 sin asignarlo de nuevo. | Continúa disponible. |
 
 **Estado final previsto:** Se conservan estado devuelto, fecha, historial y disponibilidad. Si no hay acceso al ambiente o al mecanismo autorizado, registrar bloqueo únicamente al intentar ejecutar.

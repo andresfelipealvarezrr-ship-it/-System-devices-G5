@@ -6,8 +6,13 @@
 
 | Paso | Acción o verificación | Resultado esperado |
 |---:|---|---|
-| 1 | En computador abrir el panel y localizar P-07A. | Datos y controles se leen y pueden utilizarse. |
-| 2 | Devolver P-07A y consultar el resultado. | La acción y el resultado son legibles; se registra la devolución. |
-| 3 | En móvil repetir con P-07B. | Se leen y utilizan controles y avisos sin texto cortado ni acciones ocultas; se registra la devolución. |
+| 1 | Abrir el panel en el computador. | El panel y sus controles son legibles y utilizables. |
+| 2 | Localizar P-07A. | El préstamo activo y la acción de devolución se identifican. |
+| 3 | Seleccionar la devolución de P-07A. | La acción se puede completar y el resultado es legible. |
+| 4 | Consultar P-07A. | El préstamo figura devuelto. |
+| 5 | Abrir el panel en el teléfono. | Los controles se leen y utilizan sin quedar ocultos o cortados. |
+| 6 | Localizar P-07B. | El préstamo activo y la acción de devolución se identifican. |
+| 7 | Seleccionar la devolución de P-07B. | La acción se puede completar y el resultado es legible. |
+| 8 | Consultar P-07B. | El préstamo figura devuelto. |
 
 **Estado final previsto:** La acción y su resultado se leen y usan en computador y teléfono, sin texto cortado ni acciones ocultas. Si no hay acceso al ambiente o al mecanismo autorizado, registrar bloqueo únicamente al intentar ejecutar.

@@ -9,7 +9,7 @@
 | Escenario | ESC-PRE-DEV-006 |
 | Técnica | Caja negra; estados y perfiles o comprobación de calidad según el criterio |
 | Datos y precondiciones | D-006: S-01 autorizado; P-06 activo; E-06 ocupado; reinicio de servicio de prueba autorizado. |
-| Acción | Consultar el script asociado. |
+| Acción | Registrar la devolución, reiniciar el servicio de prueba y consultar los estados persistidos. |
 | Resultado esperado | Se conservan estado devuelto, fecha, historial y disponibilidad. |
 | Estado | Diseño por revisar; no ejecutado. |
 
