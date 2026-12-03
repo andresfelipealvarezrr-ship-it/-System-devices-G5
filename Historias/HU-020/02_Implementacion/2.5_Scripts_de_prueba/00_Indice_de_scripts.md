@@ -1,3 +1,12 @@
 # Índice de scripts
 
-[SCR-PRE-DEV-001 a 006](../../Casos_y_scripts.md); [SCR-PRE-DEV-007 y 008](../../Calidad_casos_scripts.md). Los scripts están integrados en los archivos enlazados; adaptar a un archivo individual por caso para completar estrictamente la plantilla.
+- [SCR-PRE-DEV-001](SCR-PRE-DEV-001.md)
+- [SCR-PRE-DEV-002](SCR-PRE-DEV-002.md)
+- [SCR-PRE-DEV-003](SCR-PRE-DEV-003.md)
+- [SCR-PRE-DEV-004](SCR-PRE-DEV-004.md)
+- [SCR-PRE-DEV-005](SCR-PRE-DEV-005.md)
+- [SCR-PRE-DEV-006](SCR-PRE-DEV-006.md)
+- [SCR-PRE-DEV-007](SCR-PRE-DEV-007.md)
+- [SCR-PRE-DEV-008](SCR-PRE-DEV-008.md)
+
+Estado: no ejecutados.
