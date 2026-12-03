@@ -6,10 +6,10 @@ Documento de trabajo propuesto, pendiente de acuerdo real del equipo. No registr
 
 | Integrante | Historias | PR |
 |---|---|---|
-| Andrés | HU-020 · Devolución | [#6](../../pull/6) |
-| Luis Miguel Montalvo | HU-018 · Registrar préstamo | [#7](../../pull/7) |
-| Sebastian Gonzalez | HU-019 · Panel de préstamos | [#8](../../pull/8) |
-| Integrante 4 por confirmar | HU-021 · Marcar vencido y HU-028 · Errores | [#9](../../pull/9), [#10](../../pull/10) |
+| Andrés | HU-020 · Devolución | [#6](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/6) |
+| Luis Miguel Montalvo | HU-018 · Registrar préstamo | [#7](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/7) |
+| Sebastian Gonzalez | HU-019 · Panel de préstamos | [#8](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/8) |
+| Integrante 4 por confirmar | HU-021 · Marcar vencido y HU-028 · Errores | [#9](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/9), [#10](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/10) |
 
 Este es un reparto para exponer; la autoría en GitHub corresponde a los commits y PR reales. Cada persona debe revisar y comprender lo que presenta y registrar sus propias tareas y aportes. Grupo 4 revisa al grupo 5; grupo 5 revisa al grupo 1.
 

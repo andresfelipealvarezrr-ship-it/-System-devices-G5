@@ -6,11 +6,11 @@ Revisión de repositorios y guía realizada el 3 de diciembre de 2026. Este docu
 
 | Historia | PR | Estado observado y trabajo pendiente |
 |---|---|---|
-| HU-018 Registrar préstamo | [#7](../../pull/7) | Matriz propuesta y banco agrupado por criterio. Completar variantes de ocupado/inexistente/conflicto y beneficiarios; RNF aplicables, datos, casos y scripts individuales. |
-| HU-019 Panel de préstamos | [#8](../../pull/8) | Matriz propuesta y banco agrupado. Detallar filtros, navegación y rechazos; RNF, datos, casos y scripts individuales. |
-| HU-020 Devolución | [#6](../../pull/6) | Banco más desarrollado, matriz y ocho casos con scripts individuales. Afinar pasos, datos y preparación de ambiente; contrastar contra ficha y solicitar revisión. |
-| HU-021 Marcar vencido | [#9](../../pull/9) | Matriz propuesta y banco agrupado. Desarrollar variantes y persistencia; conservar distinción entre panel protegido y operación pública. |
-| HU-028 Errores | [#10](../../pull/10) | Matriz propuesta y banco agrupado. Separar errores combinados y desarrollar condiciones de calidad aplicables. |
+| HU-018 Registrar préstamo | [#7](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/7) | Matriz propuesta y banco agrupado por criterio. Completar variantes de ocupado/inexistente/conflicto y beneficiarios; RNF aplicables, datos, casos y scripts individuales. |
+| HU-019 Panel de préstamos | [#8](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/8) | Matriz propuesta y banco agrupado. Detallar filtros, navegación y rechazos; RNF, datos, casos y scripts individuales. |
+| HU-020 Devolución | [#6](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/6) | Banco más desarrollado, matriz y ocho casos con scripts individuales. Afinar pasos, datos y preparación de ambiente; contrastar contra ficha y solicitar revisión. |
+| HU-021 Marcar vencido | [#9](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/9) | Matriz propuesta y banco agrupado. Desarrollar variantes y persistencia; conservar distinción entre panel protegido y operación pública. |
+| HU-028 Errores | [#10](https://github.com/andresfelipealvarezrr-ship-it/-System-devices-G5/pull/10) | Matriz propuesta y banco agrupado. Separar errores combinados y desarrollar condiciones de calidad aplicables. |
 
 Las cinco PR se consultaron sin revisiones registradas. Los diseños de 018, 019, 021 y 028 están identificados como preliminares. No se puede afirmar cobertura completa solo por relacionar un caso con cada criterio. La ejecución se mantiene en no ejecutado.
 
